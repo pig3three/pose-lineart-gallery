@@ -38,7 +38,7 @@ https://github.com/pig3three/pose-lineart-gallery
 
 > 姿势线稿来源：pigthree · https://github.com/pig3three/pose-lineart-gallery
 
-完整许可协议详见本仓库 [LICENSE](LICENSE)。协议形式参考 [handraw-style 的许可证](https://github.com/yang0/handraw-style/blob/master/LICENSE)，本项目的作者、仓库及适用材料以本仓库 LICENSE 为准；这是一份自定义署名许可，并非未经修改的标准 MIT 许可证。
+完整许可协议详见本仓库 [LICENSE](LICENSE)。这是一份自定义署名许可，并非未经修改的标准 MIT 许可证。
 
 本许可仅覆盖维护者依法有权许可的部分，不授予原始照片版权、肖像权、商标等第三方权利，也不能替代必要的第三方授权。
 
